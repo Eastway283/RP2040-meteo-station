@@ -6,6 +6,9 @@
 #### English:
 Standalone desktop weather station powered by **WeAct RP2040**, **BME280**, and a **0.96" OLED display (SSD1306)**. Built with **MicroPython**, it features a custom Cyrillic UI across 3 pages, indoor comfort analytics, a 24-hour temperature chart, and manual page switching via the onboard `KEY` button.
 
+> **Другая версия / Alternative version:** Реализация автономного CSV-логгера на чистом **C (Pico SDK + LittleFS)** находится в ветке [`legacy-c`](https://github.com/Eastway283/RP2040-meteo-station/tree/legacy-c).  
+> A pure **C (Pico SDK + LittleFS)** CSV data logger implementation is available in the [`legacy-c`](https://github.com/Eastway283/RP2040-meteo-station/tree/legacy-c) branch.
+
 ---
 
 ## Возможности / Features
